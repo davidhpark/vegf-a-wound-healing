@@ -302,6 +302,20 @@ h2 .num {
   font-weight: 400;
   color: var(--accent);
 }
+
+/* Small heart that stands in for a section number */
+svg.heart {
+  width: 0.72em;
+  height: 0.72em;
+  fill: currentColor;
+  stroke: currentColor;
+}
+.toc svg.heart {
+  width: 0.8em;
+  height: 0.8em;
+  color: var(--accent);
+  vertical-align: -0.04em;
+}
 h2 + h3 {
   margin-top: 1.5rem;
 }
